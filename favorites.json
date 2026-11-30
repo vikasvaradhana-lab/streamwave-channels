@@ -8,7 +8,7 @@
   },
   {
     "name": "Star Gold HD",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=156",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=156&.m3u8",
     "logo": "https://livetv.shamon-cable.net/assets/images/stargoldhd_1788806906.png",
     "yt": null,
     "cat": "Movies"
@@ -183,7 +183,7 @@
   },
   {
     "name": "Star Sports 2 HD",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=1984",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=1984&.m3u8",
     "logo": null,
     "yt": null,
     "cat": "Sports"
@@ -193,7 +193,7 @@
     "country": "IN",
     "cat": "Sports",
     "logo": null,
-    "stream": "https://s1.raspberryip.com/4/live.php?id=1983",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=1983&.m3u8",
     "yt": null
   },
   {
@@ -201,7 +201,7 @@
     "country": "IN",
     "cat": "Sports",
     "logo": null,
-    "stream": "https://s1.raspberryip.com/4/live.php?id=155",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=155&.m3u8",
     "yt": null
   },
   {
@@ -209,14 +209,14 @@
     "country": "US",
     "cat": "Sports",
     "logo": "https://apkfolder.io/wp-content/uploads/2026/01/WILLOW_2023_Primary-Stacked.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=162",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=162&.m3u8",
     "yt": null
   },
   {
     "name": "Sony Ten 2 HD",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Six_HD.png",
     "cat": "Sports",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=891",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=891&.m3u8",
     "yt": null,
     "m3u_source": null,
     "m3u_match": null,
@@ -227,7 +227,7 @@
     "country": "IN",
     "cat": "Movies",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Movies_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=1104",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=1104&.m3u8",
     "yt": null
   },
   {
@@ -235,7 +235,7 @@
     "country": "IN",
     "cat": "Movies",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Movies_Select_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=1110",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=1110&.m3u8",
     "yt": null
   },
   {
@@ -243,7 +243,7 @@
     "country": "IN",
     "cat": "Documentary",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Nat_Geo_Wild_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=1332",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=1332&.m3u8",
     "yt": null
   },
   {
@@ -251,7 +251,7 @@
     "country": "IN",
     "cat": "Documentary",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/AnimalPlanetHDEng.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=286",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=286&.m3u8",
     "yt": null
   },
   {
@@ -467,7 +467,7 @@
   {
     "name": "Cartoon Network",
     "country": "US",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=1079",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=1079&.m3u8",
     "yt": null
   },
   {
@@ -635,7 +635,7 @@
     "country": "IN",
     "cat": "Movies",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Cinema_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=165",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=165&.m3u8",
     "yt": null
   },
   {
@@ -643,7 +643,7 @@
     "country": "IN",
     "cat": "Entertainment",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SET_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=291",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=291&.m3u8",
     "yt": null
   },
   {
@@ -651,7 +651,7 @@
     "country": "IN",
     "cat": "Entertainment",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=471",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=471&.m3u8",
     "yt": null
   },
   {
@@ -659,7 +659,7 @@
     "country": "IN",
     "cat": "Movies",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=2832",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=2832&.m3u8",
     "yt": null
   },
   {
@@ -675,7 +675,7 @@
     "country": "IN",
     "cat": "Movies",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Pix_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=762",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=762&.m3u8",
     "yt": null
   },
   {
@@ -683,7 +683,7 @@
     "country": "IN",
     "cat": "Entertainment",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Pal.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=474",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=474&.m3u8",
     "yt": null
   },
   {
@@ -691,7 +691,7 @@
     "country": "IN",
     "cat": "Kids",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_YAY.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=872",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=872&.m3u8",
     "yt": null
   },
   {
