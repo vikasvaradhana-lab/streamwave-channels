@@ -47,11 +47,11 @@
     "yt": null
   },
   {
-    "name": "Asianet Middle East",
+    "name": "Asianet Plus",
     "country": "IN",
     "cat": "Entertainment",
-    "logo": "https://vikasvaradhana-lab.github.io/streamwave-channels/asianet_middle_east.jpg",
-    "stream": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ASIANET_PLUS/images/LOGO_HD/image.png",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=1139&.m3u8",
     "yt": null
   },
   {
@@ -189,19 +189,19 @@
     "cat": "Sports"
   },
   {
-    "name": "Star Sports 1 HD",
+    "name": "Star Sports Khel",
     "country": "IN",
     "cat": "Sports",
     "logo": null,
-    "stream": "https://s1.raspberryip.com/4/live.php?id=1983&.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=1998&.m3u8",
     "yt": null
   },
   {
-    "name": "Ten Sports HD",
+    "name": "Sony Ten 3 HD",
     "country": "IN",
     "cat": "Sports",
     "logo": null,
-    "stream": "https://s1.raspberryip.com/4/live.php?id=155&.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=892&.m3u8",
     "yt": null
   },
   {
