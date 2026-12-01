@@ -193,7 +193,7 @@
     "country": "IN",
     "cat": "Sports",
     "logo": null,
-    "stream": "https://s1.raspberryip.com/4/live.php?id=1998&.m3u8",
+    "stream": "http://103.175.73.12:8080/live/151/151_0.m3u8",
     "yt": null
   },
   {
@@ -467,7 +467,7 @@
   {
     "name": "Cartoon Network",
     "country": "US",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=1079&.m3u8",
+    "stream": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8",
     "yt": null
   },
   {
@@ -635,7 +635,7 @@
     "country": "IN",
     "cat": "Movies",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Cinema_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=165&.m3u8",
+    "stream": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeecinemaapachd.smil/playlist.m3u8",
     "yt": null
   },
   {
@@ -659,7 +659,7 @@
     "country": "IN",
     "cat": "Movies",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=2832&.m3u8",
+    "stream": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8",
     "yt": null
   },
   {
