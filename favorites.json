@@ -183,8 +183,8 @@
     "m3u_referer": null
   },
   {
-    "name": "Star Sports 2 HD",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=1984&.m3u8",
+    "name": "DD Sports HD",
+    "stream": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
     "logo": null,
     "yt": null,
     "cat": "Sports"
@@ -198,11 +198,11 @@
     "yt": null
   },
   {
-    "name": "Sony Ten 3 HD",
+    "name": "PTV Sports",
     "country": "IN",
     "cat": "Sports",
     "logo": null,
-    "stream": "https://s1.raspberryip.com/4/live.php?id=892&.m3u8",
+    "stream": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8",
     "yt": null
   },
   {
@@ -640,26 +640,26 @@
     "yt": null
   },
   {
-    "name": "Star Gold HD",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=156&.m3u8",
+    "name": "Colors Cineplex",
+    "stream": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8",
     "logo": "https://livetv.shamon-cable.net/assets/images/stargoldhd_1788806906.png",
     "yt": null,
     "cat": "Movies"
   },
   {
-    "name": "SET HD",
+    "name": "Colors HD",
     "country": "IN",
     "cat": "Entertainment",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SET_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=291&.m3u8",
+    "stream": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8",
     "yt": null
   },
   {
-    "name": "SAB HD",
+    "name": "Dangal TV",
     "country": "IN",
     "cat": "Entertainment",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=471&.m3u8",
+    "stream": "https://live-dangal.akamaized.net/liveabr/playlist.m3u8",
     "yt": null
   },
   {
@@ -671,27 +671,27 @@
     "yt": null
   },
   {
-    "name": "MAX 2",
+    "name": "B4U Movies",
     "country": "IN",
     "cat": "Movies",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max2.png",
-    "stream": "http://116.90.120.149:8000/play/a131/index.m3u8",
+    "stream": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8",
     "yt": null
   },
   {
-    "name": "Sony PIX HD",
+    "name": "B4U Kadak",
     "country": "IN",
     "cat": "Movies",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Pix_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=762&.m3u8",
+    "stream": "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8",
     "yt": null
   },
   {
-    "name": "Sony Pal",
+    "name": "Bollywood Classic",
     "country": "IN",
     "cat": "Entertainment",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Pal.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=474&.m3u8",
+    "stream": "https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8",
     "yt": null
   },
   {
@@ -703,11 +703,11 @@
     "yt": null
   },
   {
-    "name": "Sony Wah",
+    "name": "B4U Music",
     "country": "IN",
     "cat": "Music",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Wah.png",
-    "stream": "http://116.90.120.149:8000/play/a11v/index.m3u8",
+    "stream": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
     "yt": null
   },
   {
@@ -761,7 +761,7 @@
     "cat": "German",
     "folder": "German",
     "logo": "http://picon.tivi-ott.net:25461/picon/GERMANY/KIKA.png",
-    "stream": "http://4y-ott.online/play/live.php?mac=00:1A:79:00:23:48&stream=699515&extension=m3u8",
+    "stream": "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8",
     "yt": null
   },
   {
@@ -788,7 +788,7 @@
     "cat": "German",
     "folder": "German",
     "logo": "http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZDFinfoHD.png",
-    "stream": "http://4y-ott.online/play/live.php?mac=00:1A:79:00:23:48&stream=699801&extension=m3u8",
+    "stream": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8",
     "yt": null
   },
   {
@@ -851,7 +851,7 @@
     "cat": "German",
     "folder": "German",
     "logo": "http://picon.tivi-ott.net:25461/picon/NEDERLAND/DisneyChannelHD.png",
-    "stream": "http://4y-ott.online/play/live.php?mac=00:1A:79:00:23:48&stream=699522&extension=m3u8",
+    "stream": "https://s6.hopslan.com/disneyX/index.m3u8",
     "yt": null
   },
   {
@@ -869,7 +869,7 @@
     "cat": "German",
     "folder": "German",
     "logo": "http://picon.tivi-ott.net:25461/picon/NEDERLAND/ComedyCentralDEHD.png",
-    "stream": "http://4y-ott.online/play/live.php?mac=00:1A:79:00:23:48&stream=699672&extension=m3u8",
+    "stream": "https://ma.anixa.tv/clips/stream/comedy_central/playlist.php&.m3u8",
     "yt": null
   },
   {
@@ -896,7 +896,7 @@
     "cat": "German",
     "folder": "German",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Welt_Fernsehen_2018.svg/320px-Welt_Fernsehen_2018.svg.png",
-    "stream": "http://4y-ott.online/play/live.php?mac=00:1A:79:00:23:48&stream=699795&extension=m3u8",
+    "stream": "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8",
     "yt": null
   },
   {
