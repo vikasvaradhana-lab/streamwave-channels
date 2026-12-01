@@ -7,11 +7,12 @@
     "cat": "Movies"
   },
   {
-    "name": "Star Gold HD",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=156&.m3u8",
-    "logo": "https://livetv.shamon-cable.net/assets/images/stargoldhd_1788806906.png",
-    "yt": null,
-    "cat": "Movies"
+    "name": "Zee Cinema HD",
+    "country": "IN",
+    "cat": "Movies",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Cinema_HD.png",
+    "stream": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeecinemaapachd.smil/playlist.m3u8",
+    "yt": null
   },
   {
     "name": "KTV HD",
@@ -47,11 +48,11 @@
     "yt": null
   },
   {
-    "name": "Asianet Plus",
+    "name": "Asianet Middle East",
     "country": "IN",
     "cat": "Entertainment",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ASIANET_PLUS/images/LOGO_HD/image.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=1139&.m3u8",
+    "logo": "https://vikasvaradhana-lab.github.io/streamwave-channels/asianet_middle_east.jpg",
+    "stream": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8",
     "yt": null
   },
   {
@@ -631,12 +632,11 @@
     "yt": null
   },
   {
-    "name": "Zee Cinema HD",
-    "country": "IN",
-    "cat": "Movies",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Cinema_HD.png",
-    "stream": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeecinemaapachd.smil/playlist.m3u8",
-    "yt": null
+    "name": "Star Gold HD",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=156&.m3u8",
+    "logo": "https://livetv.shamon-cable.net/assets/images/stargoldhd_1788806906.png",
+    "yt": null,
+    "cat": "Movies"
   },
   {
     "name": "SET HD",
