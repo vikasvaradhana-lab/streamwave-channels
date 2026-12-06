@@ -11,7 +11,7 @@
     "country": "IN",
     "cat": "Movies",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Cinema_HD.png",
-    "stream": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeecinemaapachd.smil/playlist.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=165&.m3u8",
     "yt": null
   },
   {
@@ -183,8 +183,8 @@
     "m3u_referer": null
   },
   {
-    "name": "DD Sports HD",
-    "stream": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
+    "name": "Star Sports 2 HD",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=1984&.m3u8",
     "logo": null,
     "yt": null,
     "cat": "Sports"
@@ -198,11 +198,11 @@
     "yt": null
   },
   {
-    "name": "PTV Sports",
+    "name": "Sony Ten 3 HD",
     "country": "IN",
     "cat": "Sports",
     "logo": null,
-    "stream": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=892&.m3u8",
     "yt": null
   },
   {
@@ -458,7 +458,7 @@
     "country": "IN",
     "cat": "Kids",
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/59/Pogo_TV_logo.svg/512px-Pogo_TV_logo.svg.png",
-    "stream": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/56.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=559&.m3u8",
     "yt": null
   },
   {
@@ -466,7 +466,7 @@
     "country": "IN",
     "cat": "Kids",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_YAY.png",
-    "stream": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/23.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=872&.m3u8",
     "yt": null
   },
   {
@@ -501,10 +501,10 @@
     "yt": null
   },
   {
-    "name": "Nick Bangla",
+    "name": "Nick",
     "country": "BD",
     "cat": "Kids",
-    "stream": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/64.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=544&.m3u8",
     "yt": null
   },
   {
@@ -558,9 +558,9 @@
     "yt": null
   },
   {
-    "name": "ZB Cartoon",
+    "name": "Sonic",
     "country": "IN",
-    "stream": "https://server.zillarbarta.com/zbcatun/video.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=545&.m3u8",
     "yt": null
   },
   {
@@ -647,19 +647,19 @@
     "cat": "Movies"
   },
   {
-    "name": "Colors HD",
+    "name": "SET HD",
     "country": "IN",
     "cat": "Entertainment",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SET_HD.png",
-    "stream": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=291&.m3u8",
     "yt": null
   },
   {
-    "name": "Dangal TV",
+    "name": "SAB HD",
     "country": "IN",
     "cat": "Entertainment",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB_HD.png",
-    "stream": "https://live-dangal.akamaized.net/liveabr/playlist.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=471&.m3u8",
     "yt": null
   },
   {
@@ -671,27 +671,27 @@
     "yt": null
   },
   {
-    "name": "B4U Movies",
+    "name": "Sony MAX 1",
     "country": "IN",
     "cat": "Movies",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max2.png",
-    "stream": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=3418&.m3u8",
     "yt": null
   },
   {
-    "name": "B4U Kadak",
+    "name": "Sony PIX HD",
     "country": "IN",
     "cat": "Movies",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Pix_HD.png",
-    "stream": "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=762&.m3u8",
     "yt": null
   },
   {
-    "name": "Bollywood Classic",
+    "name": "Sony Pal",
     "country": "IN",
     "cat": "Entertainment",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Pal.png",
-    "stream": "https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=474&.m3u8",
     "yt": null
   },
   {
@@ -699,15 +699,15 @@
     "country": "IN",
     "cat": "Kids",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_YAY.png",
-    "stream": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/23.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=872&.m3u8",
     "yt": null
   },
   {
-    "name": "B4U Music",
+    "name": "Sony Wah",
     "country": "IN",
     "cat": "Music",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Wah.png",
-    "stream": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=1393&.m3u8",
     "yt": null
   },
   {
