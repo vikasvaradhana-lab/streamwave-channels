@@ -173,36 +173,35 @@
     "yt": null
   },
   {
-    "name": "Willow Plus",
-    "logo": "https://apkfolder.io/wp-content/uploads/2026/01/WILLOW_2023_Primary-Stacked.png",
-    "cat": "Sports",
-    "stream": "https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8",
-    "yt": null,
-    "m3u_source": null,
-    "m3u_match": null,
-    "m3u_referer": null
-  },
-  {
-    "name": "Star Sports 2 HD",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=1984&.m3u8",
-    "logo": null,
-    "yt": null,
-    "cat": "Sports"
-  },
-  {
-    "name": "Star Sports Khel",
+    "name": "Sony Ten 5 HD",
     "country": "IN",
     "cat": "Sports",
-    "logo": null,
-    "stream": "http://103.175.73.12:8080/live/151/151_0.m3u8",
+    "logo": "https://apkfolder.io/wp-content/uploads/2026/01/WILLOW_2023_Primary-Stacked.png",
+    "stream": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8",
     "yt": null
   },
   {
-    "name": "Sony Ten 3 HD",
+    "name": "Star Sports 1 Hindi",
     "country": "IN",
     "cat": "Sports",
     "logo": null,
-    "stream": "https://s1.raspberryip.com/4/live.php?id=892&.m3u8",
+    "stream": "https://starsportshindiii.pages.dev/index.m3u8",
+    "yt": null
+  },
+  {
+    "name": "TNT Sports 1",
+    "country": "UK",
+    "cat": "Sports",
+    "logo": "https://i.imgur.com/k9xK4mN.png",
+    "stream": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8",
+    "yt": null
+  },
+  {
+    "name": "T Sports HD",
+    "country": "BD",
+    "cat": "Sports",
+    "logo": "https://i.imgur.com/9zX3w0y.png",
+    "stream": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8",
     "yt": null
   },
   {
@@ -210,14 +209,14 @@
     "country": "US",
     "cat": "Sports",
     "logo": "https://apkfolder.io/wp-content/uploads/2026/01/WILLOW_2023_Primary-Stacked.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=162&.m3u8",
+    "stream": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8",
     "yt": null
   },
   {
     "name": "Sony Ten 2 HD",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Six_HD.png",
     "cat": "Sports",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=891&.m3u8",
+    "stream": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8",
     "yt": null,
     "m3u_source": null,
     "m3u_match": null,
