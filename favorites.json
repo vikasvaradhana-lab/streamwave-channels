@@ -453,19 +453,19 @@
     "yt": null
   },
   {
-    "name": "Pogo",
-    "country": "IN",
+    "name": "MeTV Toons",
+    "country": "US",
     "cat": "Kids",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/59/Pogo_TV_logo.svg/512px-Pogo_TV_logo.svg.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=559&.m3u8",
+    "logo": "https://i.imgur.com/8w3pT2R.png",
+    "stream": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8",
     "yt": null
   },
   {
-    "name": "Sony Yay!",
-    "country": "IN",
+    "name": "Moonbug Kids",
+    "country": "US",
     "cat": "Kids",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_YAY.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=872&.m3u8",
+    "logo": "https://i.imgur.com/fK9R4M2.png",
+    "stream": "https://moonbug-rokuus.amagi.tv/playlist.m3u8",
     "yt": null
   },
   {
@@ -500,10 +500,11 @@
     "yt": null
   },
   {
-    "name": "Nick",
-    "country": "BD",
+    "name": "Nick Jr.",
+    "country": "US",
     "cat": "Kids",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=544&.m3u8",
+    "logo": "",
+    "stream": "https://streaming.onnethn.com/NICK_JR/playlist.m3u8",
     "yt": null
   },
   {
@@ -545,9 +546,9 @@
     "yt": null
   },
   {
-    "name": "ducktv",
+    "name": "Duck TV",
     "country": "US",
-    "stream": "https://jmp2.uk/stvp-ESBC4700001GR",
+    "stream": "https://d6lk10bkdgfae.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n0stmvwxmsf5c/playlist.m3u8",
     "yt": null
   },
   {
@@ -557,9 +558,11 @@
     "yt": null
   },
   {
-    "name": "Sonic",
-    "country": "IN",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=545&.m3u8",
+    "name": "Barbie and Friends",
+    "country": "US",
+    "cat": "Kids",
+    "logo": "https://i.imgur.com/j1K7vN4.png",
+    "stream": "https://d1xqdnwy1bo05f.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/barb.m3u8",
     "yt": null
   },
   {
