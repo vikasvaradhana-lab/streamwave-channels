@@ -1,45 +1,5 @@
 [
   {
-    "name": "The Movie Club",
-    "stream": "https://d2tiq0lnb179mp.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gp7rpz72nscfl/6c56939e-efec-4b8e-865d-6f72ba9de306/3.m3u8",
-    "logo": "https://i.imgur.com/p16HNIM.png",
-    "yt": null,
-    "cat": "Movies"
-  },
-  {
-    "name": "Zee Cinema HD",
-    "country": "IN",
-    "cat": "Movies",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Cinema_HD.png",
-    "stream": "https://s1.raspberryip.com/4/live.php?id=165&.m3u8",
-    "yt": null
-  },
-  {
-    "name": "KTV HD",
-    "country": "IN",
-    "cat": "Movies",
-    "logo": "https://sund-images.sunnxt.com/194405/640x360_KTVHD_194405_3c6880f0-468e-48f4-b09a-89fd5fed775d.jpg",
-    "stream": "https://livestream.sunnxt.com/61477b4c8d8d45d5a49e044cc1dffc60/KTVHDB_IN_index.mpd",
-    "yt": null,
-    "license_key": "data:application/json;base64,eyJrZXlzIjpbeyJrdHkiOiJvY3QiLCJraWQiOiJOUjVVYzVHN1JjdXNadExMbnNEQ2xBIiwiayI6Ik85WkdkVDlKQS03anRBUmtiSGdaMHcifV19"
-  },
-  {
-    "name": "Kochu TV",
-    "country": "IN",
-    "stream": "https://livestream.sunnxt.com/1893b9ab790747cb80a584873a608dcb/KochuTVB_IN_index.mpd",
-    "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kochu_TV.png",
-    "yt": null,
-    "license_key": "data:application/json;base64,eyJrZXlzIjogW3sia3R5IjogIm9jdCIsICJraWQiOiAiYzFUN016c01RVm04YkVNOFRiRTlEdyIsICJrIjogIi1faTBvUl9yOTlMdTBpZ3dCcGVSZGcifV19"
-  },
-  {
-    "name": "Surya Movies",
-    "country": "IN",
-    "stream": "https://livestream.sunnxt.com/e24ee14c395945bd8ccb065e1bce8b9b/SuryaMoviesB_IN_index.mpd",
-    "logo": "https://sund-images.sunnxt.com/194385/640x360_SuryaMovies_194385_2d5dbc38-915d-4e41-b8b0-ea98ca6c88d3.jpg",
-    "yt": null,
-    "license_key": "data:application/json;base64,eyJrZXlzIjpbeyJrdHkiOiJvY3QiLCJraWQiOiJhMmU4enZjQ1R5MmltMExoRGNFX2lRIiwiayI6IkxvUmd4SDBfQVdrLUdUMjZXV09sNFEifV19"
-  },
-  {
     "name": "Asianet Movies",
     "country": "IN",
     "cat": "Movies",
@@ -48,12 +8,12 @@
     "yt": null
   },
   {
-    "name": "Asianet Middle East",
+    "name": "Surya Movies",
     "country": "IN",
-    "cat": "Entertainment",
-    "logo": "https://vikasvaradhana-lab.github.io/streamwave-channels/asianet_middle_east.jpg",
-    "stream": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8",
-    "yt": null
+    "stream": "https://livestream.sunnxt.com/e24ee14c395945bd8ccb065e1bce8b9b/SuryaMoviesB_IN_index.mpd",
+    "logo": "https://sund-images.sunnxt.com/194385/640x360_SuryaMovies_194385_2d5dbc38-915d-4e41-b8b0-ea98ca6c88d3.jpg",
+    "yt": null,
+    "license_key": "data:application/json;base64,eyJrZXlzIjpbeyJrdHkiOiJvY3QiLCJraWQiOiJhMmU4enZjQ1R5MmltMExoRGNFX2lRIiwiayI6IkxvUmd4SDBfQVdrLUdUMjZXV09sNFEifV19"
   },
   {
     "name": "Surya Comedy",
@@ -80,15 +40,47 @@
     "license_key": "data:application/json;base64,eyJrZXlzIjpbeyJrdHkiOiJvY3QiLCJraWQiOiI2dWc0ek5kZFNoLV85djE5MGNsM2dBIiwiayI6Imdsbk9EQkVuSmFUU3lVMFZRZ2RDWHcifV19"
   },
   {
+    "name": "Mazhavil Manorama HD",
+    "country": "IN",
+    "stream": "https://mumt07.tangotv.in/zHjX9OFlMAZHAVILMANORAMAHD/index.m3u8",
+    "yt": null
+  },
+  {
     "name": "Flowers TV USA",
     "country": "IN",
     "stream": "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/flowers_nim_https/050522/flowers/playlist.m3u8",
     "yt": null
   },
   {
-    "name": "Mazhavil Manorama HD",
+    "name": "Amrita TV",
     "country": "IN",
-    "stream": "https://mumt07.tangotv.in/zHjX9OFlMAZHAVILMANORAMAHD/index.m3u8",
+    "cat": "Entertainment",
+    "logo": "https://i.imgur.com/WdSjlPl.png",
+    "stream": "https://ddash74r36xqp.cloudfront.net/master.m3u8",
+    "yt": null
+  },
+  {
+    "name": "DD Malayalam",
+    "country": "IN",
+    "cat": "Entertainment",
+    "logo": "https://i.imgur.com/ywm2dTl.png",
+    "stream": "https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/index.m3u8",
+    "yt": null
+  },
+  {
+    "name": "Kairali TV",
+    "country": "IN",
+    "cat": "Entertainment",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Kairali_TV.png",
+    "stream": "https://streams.tangotv.in/KAIRALI/ORIGIN/index.m3u8",
+    "yt": null
+  },
+  {
+    "name": "Kaumudy TV",
+    "country": "IN",
+    "cat": "Entertainment",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Kaumudy_TV.png",
+    "stream": "https://oqgdrkxby4rm-hls-live.5centscdn.com/kaumudytv/live.stream/playlist.m3u8",
     "yt": null
   },
   {
@@ -97,6 +89,14 @@
     "stream": "https://j78dp346yq5r-hls-live.5centscdn.com/safari/live.stream/playlist.m3u8",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAFARI_TV/images/LOGO_HD/image.png",
     "yt": null
+  },
+  {
+    "name": "Kochu TV",
+    "country": "IN",
+    "stream": "https://livestream.sunnxt.com/1893b9ab790747cb80a584873a608dcb/KochuTVB_IN_index.mpd",
+    "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kochu_TV.png",
+    "yt": null,
+    "license_key": "data:application/json;base64,eyJrZXlzIjogW3sia3R5IjogIm9jdCIsICJraWQiOiAiYzFUN016c01RVm04YkVNOFRiRTlEdyIsICJrIjogIi1faTBvUl9yOTlMdTBpZ3dCcGVSZGcifV19"
   },
   {
     "name": "Asianet News",
@@ -647,6 +647,14 @@
     "cat": "Movies"
   },
   {
+    "name": "Zee Cinema HD",
+    "country": "IN",
+    "cat": "Movies",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Cinema_HD.png",
+    "stream": "https://s1.raspberryip.com/4/live.php?id=165&.m3u8",
+    "yt": null
+  },
+  {
     "name": "SET HD",
     "country": "IN",
     "cat": "Entertainment",
@@ -687,6 +695,13 @@
     "yt": null
   },
   {
+    "name": "The Movie Club",
+    "stream": "https://d2tiq0lnb179mp.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gp7rpz72nscfl/6c56939e-efec-4b8e-865d-6f72ba9de306/3.m3u8",
+    "logo": "https://i.imgur.com/p16HNIM.png",
+    "yt": null,
+    "cat": "Movies"
+  },
+  {
     "name": "Sony Pal",
     "country": "IN",
     "cat": "Entertainment",
@@ -709,6 +724,15 @@
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Wah.png",
     "stream": "https://s1.raspberryip.com/4/live.php?id=1393&.m3u8",
     "yt": null
+  },
+  {
+    "name": "KTV HD",
+    "country": "IN",
+    "cat": "Movies",
+    "logo": "https://sund-images.sunnxt.com/194405/640x360_KTVHD_194405_3c6880f0-468e-48f4-b09a-89fd5fed775d.jpg",
+    "stream": "https://livestream.sunnxt.com/61477b4c8d8d45d5a49e044cc1dffc60/KTVHDB_IN_index.mpd",
+    "yt": null,
+    "license_key": "data:application/json;base64,eyJrZXlzIjpbeyJrdHkiOiJvY3QiLCJraWQiOiJOUjVVYzVHN1JjdXNadExMbnNEQ2xBIiwiayI6Ik85WkdkVDlKQS03anRBUmtiSGdaMHcifV19"
   },
   {
     "name": "SR Fernsehen",
