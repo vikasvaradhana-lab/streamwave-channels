@@ -1,5 +1,13 @@
 [
   {
+    "name": "Asianet Cinema",
+    "country": "IN",
+    "cat": "Movies",
+    "logo": "https://i.imgur.com/cps67hs.png",
+    "stream": "https://b-tr1.planetcast.in/asianet/master.m3u8",
+    "yt": null
+  },
+  {
     "name": "Asianet Movies",
     "country": "IN",
     "cat": "Movies",
@@ -65,14 +73,6 @@
     "cat": "Entertainment",
     "logo": "https://i.imgur.com/ywm2dTl.png",
     "stream": "https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/index.m3u8",
-    "yt": null
-  },
-  {
-    "name": "Kairali TV",
-    "country": "IN",
-    "cat": "Entertainment",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Kairali_TV.png",
-    "stream": "https://streams.tangotv.in/KAIRALI/ORIGIN/index.m3u8",
     "yt": null
   },
   {
