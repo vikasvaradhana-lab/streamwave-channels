@@ -960,5 +960,45 @@
     "logo": null,
     "stream": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
     "yt": null
+  },
+  {
+    "name": "Kappa TV",
+    "country": "IN",
+    "cat": "Music",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Kappa_TV.png",
+    "stream": "https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8",
+    "yt": null
+  },
+  {
+    "name": "Hindi Hits",
+    "country": "IN",
+    "cat": "Music",
+    "logo": "https://i.imgur.com/8vM3bK2.png",
+    "stream": "https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8",
+    "yt": null
+  },
+  {
+    "name": "Mastiii",
+    "country": "IN",
+    "cat": "Music",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Mastiii.png",
+    "stream": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8",
+    "yt": null
+  },
+  {
+    "name": "9XM",
+    "country": "IN",
+    "cat": "Music",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/9XM.png",
+    "stream": "https://streams.tangotv.in/9XM/ORIGIN/index.m3u8",
+    "yt": null
+  },
+  {
+    "name": "Music India",
+    "country": "IN",
+    "cat": "Music",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Music_India.png",
+    "stream": "https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8",
+    "yt": null
   }
 ]
