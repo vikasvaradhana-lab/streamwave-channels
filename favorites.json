@@ -173,27 +173,27 @@
     "yt": null
   },
   {
-    "name": "Ten Cricket",
+    "name": "DD Sports HD",
     "country": "IN",
     "cat": "Sports",
-    "logo": "https://apkfolder.io/wp-content/uploads/2026/01/WILLOW_2023_Primary-Stacked.png",
-    "stream": "https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/DD_Sports.png",
+    "stream": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
     "yt": null
   },
   {
-    "name": "Star Sports 1 Hindi",
-    "country": "IN",
+    "name": "PTV Sports",
+    "country": "PK",
     "cat": "Sports",
-    "logo": null,
-    "stream": "https://starsportshindiii.pages.dev/index.m3u8",
+    "logo": "https://i.imgur.com/8V7P6xJ.png",
+    "stream": "https://tvsen5.aynaott.com/kP9vX2mZ7qL5/index.m3u8",
     "yt": null
   },
   {
-    "name": "TNT Sports 1",
-    "country": "UK",
+    "name": "beIN SPORTS",
+    "country": "QA",
     "cat": "Sports",
-    "logo": "https://i.imgur.com/k9xK4mN.png",
-    "stream": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8",
+    "logo": "https://i.imgur.com/1sZ9rJ5.png",
+    "stream": "https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8",
     "yt": null
   },
   {
@@ -201,7 +201,7 @@
     "country": "BD",
     "cat": "Sports",
     "logo": "https://i.imgur.com/9zX3w0y.png",
-    "stream": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8",
+    "stream": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
     "yt": null
   },
   {
@@ -223,19 +223,19 @@
     "m3u_referer": null
   },
   {
-    "name": "HBO 2",
+    "name": "AXN Movies",
     "country": "US",
     "cat": "Movies",
-    "logo": "https://i.imgur.com/8x5Y5rC.png",
-    "stream": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8",
+    "logo": "https://i.imgur.com/p16HNIM.png",
+    "stream": "http://50.7.120.34:8080/AXN_BLACK/index.m3u8",
     "yt": null
   },
   {
-    "name": "EPIX TV",
+    "name": "HBO+ Latin America",
     "country": "US",
     "cat": "Movies",
-    "logo": "https://i.imgur.com/7oQ5xY2.png",
-    "stream": "https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8",
+    "logo": "https://i.imgur.com/8x5Y5rC.png",
+    "stream": "https://streaming.onnethn.com/HBO/playlist.m3u8",
     "yt": null
   },
   {
