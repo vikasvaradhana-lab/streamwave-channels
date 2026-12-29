@@ -261,9 +261,11 @@
     "yt": null
   },
   {
-    "name": "Times NOW",
+    "name": "CNN-News18",
     "country": "IN",
-    "stream": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/index.m3u8",
+    "cat": "News",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNN_News18.png",
+    "stream": "https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8",
     "yt": null
   },
   {
@@ -275,7 +277,7 @@
   {
     "name": "India Today",
     "country": "IN",
-    "stream": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-293160/master.m3u8",
+    "stream": "https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8",
     "yt": null
   },
   {
