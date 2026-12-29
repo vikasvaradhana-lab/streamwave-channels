@@ -269,15 +269,21 @@
     "yt": null
   },
   {
-    "name": "Mirror Now",
-    "country": "IN",
-    "stream": "https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8",
-    "yt": null
-  },
-  {
     "name": "India Today",
     "country": "IN",
     "stream": "https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8",
+    "yt": null
+  },
+  {
+    "name": "NDTV English",
+    "country": "IN",
+    "stream": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8",
+    "yt": null
+  },
+  {
+    "name": "Mirror Now",
+    "country": "IN",
+    "stream": "https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8",
     "yt": null
   },
   {
@@ -290,12 +296,6 @@
     "name": "Wion News",
     "country": "IN",
     "stream": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
-    "yt": null
-  },
-  {
-    "name": "NDTV English",
-    "country": "IN",
-    "stream": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8",
     "yt": null
   },
   {
